@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Room Management</title>
+    <link rel="stylesheet" href="admin_rooms.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Manage Rooms</h1>
+        <nav> <a href="06_ApprovalPage.html">Back to Admin</a> <a href="01_home_page.html">Logout</a> </nav>
+    </header>
+    <main>
+        <section>
+            <h2>All Rooms</h2>
+            <div id="room-list"></div>
+        </section>
+        <section>
+            <h2>Add New Room</h2>
+            <form id="add-room-form">
+                <input type="text" id="room-name" placeholder="Room Name" required />
+                <input type="number" id="capacity" placeholder="Capacity" required />
+                <input type="text" id="location" placeholder="Location" required />
+                <button type="submit">Add Room</button>
+            </form>
+        </section>
+    </main>
+    <script type="module" src="admin_rooms.js"></script>
+</body>
+
+</html>

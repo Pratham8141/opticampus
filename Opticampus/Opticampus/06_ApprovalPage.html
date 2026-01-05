@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Booking Approvals</title>
+  <link rel="stylesheet" href="06_approval.css" />
+</head>
+<body>
+  <header>
+    <h1>Approve Bookings</h1>
+    <nav>
+      <a href="admin-rooms.html">Room List</a>
+      <a href="#" id="add-event-btn">+ Add Event</a>
+      <a href="01_home_page.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="approval-container">
+      <h2>Pending Requests</h2>
+      <div id="pending-requests" class="approval-list">
+        <!-- Requests will be inserted here dynamically -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Event Scheduling Modal -->
+  <div id="eventModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>Schedule an Event</h2>
+      <form id="eventForm">
+        <label>Date:
+          <input type="date" id="eventDate" required />
+        </label>
+        <label>Title:
+          <input type="text" id="eventTitle" required />
+        </label>
+        <label>Time:
+          <input type="text" id="eventTime" required placeholder="e.g., 10:00 AM - 12:00 PM" />
+        </label>
+        <label>Venue:
+          <input type="text" id="eventVenue" required />
+        </label>
+        <button type="submit">Schedule</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="06_approval.js"></script>
+</body>
+</html>

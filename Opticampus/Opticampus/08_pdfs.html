@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download PDFs</title>
+  <link rel="stylesheet" href="08_pdfs_style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <h1>Download PDFs</h1>
+    <nav>
+      <a href="01_home_page.html">HOME</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search-container">
+      <input type="text" id="searchInput" placeholder="Search books..." />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section id="books" class="book-list-container">
+      <!-- Book cards will be added dynamically here -->
+    </section>
+
+    <div class="center-button">
+      <button id="showfav">Show Favourites</button>
+    </div>
+  </main>
+
+  <script src="08_pdfs.js"></script>
+</body>
+</html>

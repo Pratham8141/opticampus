@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus Resource Optimizer - Panels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="09_resources_style.css">
+</head>
+<body>
+    <header>
+        <h1>Resources</h1>
+        <nav>
+            <a class="anchor" href="01_home_page.html">HOME</a>
+          </nav>
+          
+      </header>
+    
+
+  <section class="how-it-works">
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon">
+          <span class="step-number">1</span>
+          <span class="icon">📅</span>
+        </div>
+        <h4>Event Calendar</h4>
+        <p>Check upcoming events, workshops, and campus activities.</p>
+        <button class="btn-primary" id="calendar">View Calendar</button>
+      </div>
+      <div class="step">
+        <div class="step-icon">
+          <span class="step-number">2</span>
+          <span class="icon">📂</span>
+        </div>
+        <h4>Download PDFs</h4>
+        <p>Access important study materials, lecture notes, and documents.</p>
+        <button class="btn-primary" id="download">Download</button>
+      </div>
+      <div class="step">
+        <div class="step-icon">
+          <span class="step-number">3</span>
+          <span class="icon">📝</span>
+        </div>
+        <h4>PYQs</h4>
+        <p>Find previous year questions to help with your exam preparations.</p>
+        <button class="btn-primary" id="PYQs">Browse PYQs</button>
+      </div>
+    </div>
+  </section>
+  <script>
+    document.getElementById("calendar").onclick = function () {
+      location.href = "07_calendar.html";
+    }
+    document.getElementById("PYQs").onclick = function () {
+      location.href = "10_resources.html";
+    }
+    document.getElementById("download").onclick = function () {
+      location.href = "08_pdfs.html";
+    }
+</script>
+

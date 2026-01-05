@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Branch-wise PYQs</title>
+  <link rel="stylesheet" href="10_style4.css">
+</head>
+<body>
+
+<header>
+  <h1>Previous Year Questions</h1>
+    <nav>
+      <a href="01_home_page.html">HOME</a>
+    </nav>
+</header>
+
+<div class="filter-container">
+  <label for="sort-subject">Sort by Subject:</label>
+  <select id="sort-subject">
+    <option value="all">All</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CIVIL</option>
+  </select>
+
+  <label for="sort-year">Sort by Year:</label>
+  <select id="sort-year">
+    <option value="all">All</option>
+    <option value="1">2022</option>
+    <option value="2">2023</option>
+    <option value="3">2024</option>
+  </select>
+</div>
+
+<div class="branch-container" id="branch-container">
+
+  <div class="branch" data-subject="CSE" data-year="1">
+    <h2>CSE</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1e0yOHr0gqRlxNjUfFVenaDIUFTvnYuqc/view?usp=drivesdk">CSE 2022</a>
+  </div>
+
+  <div class="branch" data-subject="CSE" data-year="2">
+    <h2>CSE</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1ZHnLsrfEka2qZIiaP3DzcQFJucEgWQBz/view?usp=drivesdk">CSE 2023</a>
+  </div>
+
+  <div class="branch" data-subject="ECE" data-year="1">
+    <h2>ECE</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1HTplT3nVJuXAWb8rUvEl-4w72nOGQQjF/view?usp=drivesdk">ECE 2022</a>
+  </div>
+
+  <div class="branch" data-subject="ECE" data-year="2">
+    <h2>ECE</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1HWsAONZ1uCMmlJJlZ14Z3b_0-beKlyJz/view?usp=drivesdk">ECE 2023</a>
+  </div>
+
+  <div class="branch" data-subject="MECH" data-year="1">
+    <h2>MECH</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1Hh0o9W20bM9LJWYHwxdzYitdo5EuIjXz/view?usp=drivesdk">MECH 2022</a>
+  </div>
+
+  <div class="branch" data-subject="MECH" data-year="2">
+    <h2>MECH</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1Z79P06Re1MMfs-vKLJIEbcAJPbHSMMvM/view?usp=drivesdk">MECH 2023</a>
+  </div>
+
+  <div class="branch" data-subject="CIVIL" data-year="1">
+    <h2>CIVIL</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1ZGyXy7QFIG-wlnlsT8O1SfSvaI8VgU8w/view?usp=drivesdk">CIVIL 2022</a>
+  </div>
+
+  <div class="branch" data-subject="CIVIL" data-year="2">
+    <h2>CIVIL</h2>
+    <a class="pdf-link" href="https://drive.google.com/file/d/1Z6KKaauLqQbKn3CPgCi99augYwR3mSm0/view?usp=drivesdk">CIVIL 2023</a>
+  </div>
+
+</div>
+
+<script>
+  const subjectFilter = document.getElementById('sort-subject');
+  const yearFilter = document.getElementById('sort-year');
+  const branches = document.querySelectorAll('.branch');
+
+  function filterPapers() {
+    const selectedSubject = subjectFilter.value;
+    const selectedYear = yearFilter.value;
+
+    branches.forEach(branch => {
+      const subject = branch.getAttribute('data-subject');
+      const year = branch.getAttribute('data-year');
+      const subjectMatch = selectedSubject === 'all' || selectedSubject === subject;
+      const yearMatch = selectedYear === 'all' || selectedYear === year;
+      branch.style.display = subjectMatch && yearMatch ? 'block' : 'none';
+    });
+  }
+
+  subjectFilter.addEventListener('change', filterPapers);
+  yearFilter.addEventListener('change', filterPapers);
+</script>
+
+</body>
+</html>

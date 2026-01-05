@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OptiCampus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="01_home_styles.css"/>
+</head>
+<body>
+  <div class="hero-bg">
+    <header class="glass">
+      <h1>OptiCampus</h1>
+      <p class="tagline">Plan smarter, learn better</p>
+      <div class="btn-container">
+        <button class="btn-secondary" id="resources">Resources</button>
+        <button class="btn-primary" id="login">Login / Sign Up</button>
+      </div>
+    </header>
+
+    <section class="features glass">
+      <div class="feature-box">
+        <h3>🚦 Real-Time Availability</h3>
+        <p>Check which resources are available at any moment.</p>
+      </div>
+      <div class="feature-box">
+        <h3>⚡ Instant Booking</h3>
+        <p>Reserve rooms and labs with just a few clicks (login to reserve rooms and labs).</p>
+      </div>
+      <div class="feature-box">
+        <h3>📊 Transparent Scheduling</h3>
+        <p>Get clear, organized information on all bookings.</p>
+      </div>
+    </section>
+
+    <section class="how-it-works glass">
+      <h2 class="animated-heading">HOW IT WORKS</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-icon">
+            <span class="step-number">1</span>
+            <span class="icon">🔑</span>
+          </div>
+          <h4>Login</h4>
+          <p>Sign in using your campus credentials.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">
+            <span class="step-number">2</span>
+            <span class="icon">📅</span>
+          </div>
+          <h4>Choose Resource & Time</h4>
+          <p>Pick your preferred room and available time slot.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">
+            <span class="step-number">3</span>
+            <span class="icon">✅</span>
+          </div>
+          <h4>Book & Relax</h4>
+          <p>Submit your booking and receive confirmation instantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="glass">
+      <p>
+        <a href="#">About</a> | <a href="#">Contact</a> | <a href="#">Terms</a>
+      </p>
+      <p>&copy; 2025 Smart Campus. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("login").onclick = () => location.href = "login.html";
+    document.getElementById("resources").onclick = () => location.href = "09_resources.html";
+  </script>
+</body>
+</html>

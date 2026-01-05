@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club & Faculty Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="03_booking_style.css">
+</head>
+<body>
+  <header class="dashboard-header">
+    <h1>OptiCampus</h1>
+    <nav>
+      <a href="05_MyRequests.html">My Bookings</a>
+      <a href="01_home_page.html">Logout</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-main">
+    <section class="resource-section">
+      <h2>🏫 Check Available Rooms</h2>
+  
+      <div class="time-selection">
+        <label for="date">Select Date</label>
+        <input type="date" id="date" required />
+        <label for="start">Start Time</label>
+        <input type="time" id="start" required />
+        <label for="end">End Time</label>
+        <input type="time" id="end" required />
+        <button id="check-btn">Check Availability</button>
+      </div>
+  
+      <div id="room-list" class="resource-list">
+        <!-- Room cards will be inserted here -->
+      </div>
+    </section>
+  
+    <section class="booking-form-section" id="booking-form-section" style="display:none;">
+      <button class="close-btn" onclick="closeBookingForm()">❌</button>
+      <h2>BOOK A ROOM</h2>
+      <form id="booking-form">
+        <label for="room">Room</label>
+        <input type="text" id="room" name="room" readonly>
+  
+        <label for="date-booking">Date</label>
+        <input type="date" id="date-booking" name="date" required readonly>
+  
+        <label for="start-booking">Start Time</label>
+        <input type="time" id="start-booking" name="start" required readonly>
+  
+        <label for="end-booking">End Time</label>
+        <input type="time" id="end-booking" name="end" required readonly>
+  
+        <label for="purpose">Purpose</label>
+        <textarea id="purpose" name="purpose" rows="3" required></textarea>
+  
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+  </main>
+  
+  <script type="module" src="03_script.js"></script>
+  <script src="03_script.js"></script>
+</body>
+</html>

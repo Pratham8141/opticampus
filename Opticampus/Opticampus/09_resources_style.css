@@ -1,0 +1,294 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff; /* softened dark background, corrected from white */
+  color: #e0e0e0;
+  line-height: 1.6;
+  overflow-x: hidden; /* align with original */
+}
+
+/* Header Styles */
+header {
+  background: linear-gradient(135deg, #5a95ed, #020986); /* deep blue-green gradient */
+  padding: 70px 20px; /* match original padding */
+  text-align: center; /* align text */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8); /* match shadow */
+  border-bottom: 6px solid #1de9b6; /* match border color */
+  position: relative; /* preserve for nav positioning */
+}
+
+header h1 {
+  font-size: 4.5rem; /* match original */
+  font-weight: 700; /* match weight */
+  letter-spacing: 10px; /* match spacing */
+  text-transform: uppercase;
+  color: #a5d6a7; /* soft green */
+  margin-bottom: 12px; /* match margin */
+}
+
+nav {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+nav a {
+  background-color: #1de9b6; /* match btn-primary color */
+  color: #121212; /* match button text color */
+  padding: 14px 40px; /* match button padding */
+  margin-left: 10px;
+  border-radius: 40px; /* match button radius */
+  text-decoration: none;
+  font-weight: 600; /* match button weight */
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* match button transition */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7); /* match button shadow */
+  text-transform: uppercase; /* match button style */
+}
+
+nav a:hover {
+  background-color: #00bfa5; /* match btn-primary hover */
+  transform: translateY(-3px); /* match button hover */
+  box-shadow: 0 6px 20px #00bfa5aa; /* match button hover shadow */
+}
+
+/* Button Container */
+.btn-container {
+  display: flex;
+  justify-content: center; /* match original */
+  gap: 25px; /* match original */
+  flex-wrap: wrap; /* match original */
+  margin-top: 20px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #1de9b6; /* bright teal */
+  color: #121212;
+  padding: 14px 40px; /* match original */
+  border: none;
+  border-radius: 40px; /* match original */
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* match original */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7); /* match original */
+  text-transform: uppercase; /* match original */
+}
+
+.btn-primary:hover {
+  background-color: #00bfa5; /* match original */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px #00bfa5aa; /* match original */
+}
+
+.btn-secondary {
+  background-color: #0d47a1; /* deep blue, match original */
+  color: #a5d6a7; /* match original */
+  padding: 14px 40px;
+  border: 2px solid #1de9b6; /* match original */
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* match original */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  text-transform: uppercase;
+}
+
+.btn-secondary:hover {
+  background-color: #1565c0; /* match original */
+  color: #e0e0e0; /* match original */
+  border-color: #00bfa5; /* match original */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px #00bfa5aa;
+}
+
+/* Features Section */
+.features {
+  background-color: #1e1e1e; /* softened dark gray, already matching */
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  background-color: #2a2a2a; /* slightly lighter charcoal, already matching */
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 8px 24px rgba(29, 233, 182, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.feature-box:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 40px rgba(29, 233, 182, 0.6);
+}
+
+.feature-box h3 {
+  color: #1de9b6;
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.feature-box p {
+  color: #aaa;
+  font-size: 1rem;
+}
+
+/* How it Works Section */
+.how-it-works {
+  background: #1e1e1e; /* match original dark gray */
+  padding: 70px 20px; /* match original */
+  border-radius: 20px; /* match original */
+  max-width: 1100px; /* match original */
+  margin: 60px auto; /* match original */
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 77, 64, 0.6); /* match original */
+}
+
+.how-it-works h2 {
+  font-size: 3rem;
+  color: #a5d6a7; /* match original soft green */
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 50px;
+  text-transform: uppercase; /* match original */
+}
+
+.steps {
+  display: flex;
+  justify-content: center; /* match original */
+  gap: 40px; /* match original */
+  flex-wrap: wrap;
+}
+
+.step {
+  background-color: #2a2a2a; /* match original */
+  width: 280px; /* match original */
+  padding: 30px; /* match original */
+  border-radius: 18px; /* match original */
+  box-shadow: 0 6px 22px rgba(29, 233, 182, 0.25); /* match original */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+  text-align: center;
+}
+
+.step:hover {
+  transform: translateY(-10px); /* match original */
+  box-shadow: 0 14px 40px rgba(29, 233, 182, 0.5); /* match original */
+}
+
+.step-icon {
+  background-color: #1de9b6; /* match step-number color */
+  width: 44px; /* match original step-number */
+  height: 44px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(29, 233, 182, 0.7); /* match original */
+}
+
+.step-number {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  background-color: #2a2a2a; /* match feature-box background for contrast */
+  color: #1de9b6; /* match original */
+  width: 30px;
+  height: 30px;
+  font-weight: 700; /* match original */
+  border-radius: 50%;
+  border: 2px solid #1de9b6; /* match original */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  font-size: 2.2rem; /* match original */
+  color: #1de9b6; /* match original */
+}
+
+.step h4 {
+  font-size: 1.4rem; /* match original */
+  color: #a5d6a7; /* match original */
+  margin-bottom: 15px; /* match original */
+  font-weight: 700; /* align with feature-box h3 */
+}
+
+.step p {
+  font-size: 1rem;
+  color: #ccc; /* match original */
+  line-height: 1.5; /* match original */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) { /* align with original breakpoint */
+  .features,
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-container {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 3rem; /* match original */
+  }
+
+  .how-it-works h2 {
+    font-size: 2.4rem; /* match original */
+  }
+}
+
+/* Responsive Flex Layout for Features and Steps */
+.features,
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.feature-box,
+.step {
+  flex: 1 1 250px; /* match original */
+  min-width: 250px;
+  max-width: 320px;
+}
+
+@media (max-width: 900px) {
+  .feature-box,
+  .step {
+    flex: 1 1 90%;
+    max-width: 95%;
+  }
+}
+
+@media (max-width: 600px) {
+  .feature-box,
+  .step {
+    flex: 1 1 100%;
+    min-width: unset;
+  }
+}

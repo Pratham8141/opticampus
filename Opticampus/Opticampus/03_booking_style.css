@@ -1,0 +1,293 @@
+body {
+  font-family: 'Poppins', sans-serif; /* Change font to match homepage */
+  margin: 0;
+  background-color: #f4f8fb; /* Use background color from homepage */
+  color: #333;
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, #5a95ed, #020986);; /* Dark background */
+  color: white;
+  padding: 50px 20px; /* Increased padding for a larger header */
+  text-align: center;
+  border-bottom: 10px solid #00b894; /* Bottom border color */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+  position: relative; /* Allow for absolute positioning of elements */
+}
+
+.dashboard-header h1 {
+  font-size: 4rem; /* Increased font size */
+  font-weight: 700; /* Bold font for emphasis */
+  letter-spacing: 5px; /* Letter spacing for a more polished look */
+  text-transform: uppercase; /* All caps for better emphasis */
+  margin: 0;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+
+
+.dashboard-header nav {
+  margin-top: 30px; /* More space between the title and links */
+}
+
+.dashboard-header nav a {
+  color: #a8dadc; /* Lighter color for navigation links */
+  margin: 0 20px; /* Increased gap between links */
+  font-size: 1.5rem; /* Larger font size for better readability */
+  text-decoration: none;
+  font-weight: 50; /* Slightly bolder font for the links */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.dashboard-header nav a:hover {
+  color: #00b894; /* Change color on hover */
+  transform: translateY(-3px); /* Lifts the link slightly on hover */
+}
+
+.dashboard-header nav a:active {
+  transform: translateY(2px); /* Adds a small "press" effect on click */
+}
+
+.dashboard-main {
+  padding: 60px 20px; /* Similar padding as homepage section */
+  text-align: center;
+}
+
+.resource-section {
+  margin-bottom: 2rem;
+}
+
+.resource-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.room-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color:black;
+}
+
+.room-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.room-card h3 {
+  color: #004080; /* Match color to feature box titles on homepage */
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.book-btn {
+  background-color: #00b894; /* Match the primary button color */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #019d7d; /* Hover effect matches homepage button */
+  transform: translateY(-3px);
+}
+
+.book-btn[disabled] {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.booking-form-section {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.booking-form-section:hover {
+  transform: translateY(-5px);
+}
+
+.booking-form-section h2 {
+  color: #2D434E;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  display: block;
+}
+.booking-form-section{
+  color:black;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #00b894;
+  outline: none;
+}
+
+form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background-color: #019d7d;
+  transform: translateY(-2px);
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.close-btn {
+  margin-left: 500px;
+  background-color: #ff6b6b;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 1.4rem;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #ff4d4d;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+input[type="date"],
+input[type="time"] {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  
+}
+
+input[type="date"]:focus,
+input[type="time"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+  outline: none;
+  ;
+}
+
+.time-selection{
+  margin-bottom:50px;
+}
+
+#check-btn {
+  background-color: #00b894;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#check-btn:hover {
+  background-color: #00b894;
+  transform: translateY(-1px);
+}
+
+#check-btn:active {
+  background-color: #00b894;
+  transform: scale(0.97);
+}
+
+.dashboard-main {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  padding: 12px 20px;      /* Reduced padding */
+  border-radius: 10px;
+  margin: 16px auto;
+  max-width: 1200px;
+}
+
+/* Keep card colors untouched — skip .resource-list styling */
+
+/* Only update form elements inside dashboard-main */
+.dashboard-main input,
+.dashboard-main textarea,
+.dashboard-main select {
+  
+  color: #000000;
+  border: 1px solid #444;
+  background-color:white;
+}
+
+.dashboard-main label {
+  color: #dddddd;
+}
+
+.dashboard-main h2 {
+  color: #ffffff;
+}
+
+/* Shrink form section height */
+.booking-form-section {
+  padding: 12px;
+  margin-top: 20px;
+}
+
+
+/* Keep resource cards untouched by removing any background override */
